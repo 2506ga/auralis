@@ -46,6 +46,20 @@ relay/  Legacy upstream service; Auralis does not use it
 docs/   Repository documentation assets
 ```
 
+## Project status and contribution scope
+
+Auralis is a fork of an existing desktop assistant. The current project focuses on a local-first workflow, configurable AI providers, and removal of account and hosted relay requirements. See the repository history for exact changes relative to upstream.
+
+## Data flow
+
+```text
+Audio → Local transcription → Local transcript
+                                  ↓ (user-selected action)
+Optional screenshot → Configured AI provider → Answer
+```
+
+For a fully local workflow, configure a local inference provider such as Ollama. External providers process the content submitted to them; review their privacy policies before using sensitive material.
+
 ## License and attribution
 
 This fork retains the upstream Apache-2.0 license. Preserve required copyright and license notices when distributing changes.
